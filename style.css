@@ -1,0 +1,22 @@
+:root { color-scheme: light dark; --bg: #f2efe9; --card: #fbfaf7; --text: #2b2724; --muted: #6f6861; --accent: #b85c38; --line: #e2ddd5; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1c1a18; --card: #262321; --text: #ece7e1; --muted: #a59d94; --accent: #e08a62; --line: #3a3633; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 17px/1.7 -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 48px; }
+nav { display: flex; gap: 16px; font-size: 15px; margin-bottom: 24px; }
+nav a { color: var(--muted); text-decoration: none; }
+nav a[aria-current] { color: var(--accent); font-weight: 600; }
+h1 { font-size: 30px; line-height: 1.3; margin: 0 0 8px; }
+h2 { font-size: 21px; margin: 36px 0 8px; }
+p, li { margin: 8px 0; }
+a { color: var(--accent); }
+code { font: 15px ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--line); padding: 1px 5px; border-radius: 5px; }
+table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 14px; overflow: hidden; margin: 12px 0; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+tr:last-child td { border-bottom: none; }
+th { color: var(--muted); font-weight: 600; }
+.missing { color: #c0392b; font-weight: 600; }
+footer { margin-top: 48px; font-size: 14px; color: var(--muted); }
